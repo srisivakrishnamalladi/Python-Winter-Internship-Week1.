@@ -1,0 +1,164 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "id": "iqYf2Pc2qdsE"
+      },
+      "outputs": [],
+      "source": [
+        "# Python-Winter-Internship-Week1.\n",
+        "\n"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "## Task 1 — Introduction to Python\n",
+        "\n",
+        "A variable is a named storage location used to hold data in a program. For example, `age = 20` stores the value 20 in the variable age. A data type defines the kind of value stored in a variable. Common Python data types include integers (int), decimal numbers (float), strings (str) and Boolean values (bool). An if-else statement is used to make decisions in a program. Python checks a given condition and executes the if block when the condition is true. Otherwise, it executes the else block.\n",
+        "\n",
+        "Official Python Tutorial: https://docs.python.org/3/tutorial/introduction.html$0"
+      ],
+      "metadata": {
+        "id": "ZWnl5PkdrdZp"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "Task 2 — Basic Calculator"
+      ],
+      "metadata": {
+        "id": "vwgfeARnrpUG"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "num1 = float(input(\"Enter first number: \"))\n",
+        "operator = input(\"Enter operator (+, -, *, /): \")\n",
+        "num2 = float(input(\"Enter second number: \"))\n",
+        "\n",
+        "if operator == \"+\":\n",
+        "    result = num1 + num2\n",
+        "elif operator == \"-\":\n",
+        "    result = num1 - num2\n",
+        "elif operator == \"*\":\n",
+        "    result = num1 * num2\n",
+        "elif operator == \"/\":\n",
+        "    if num2 == 0:\n",
+        "        print(\"Error: Division by zero is not allowed.\")\n",
+        "    else:\n",
+        "        result = num1 / num2\n",
+        "        print(\"Result:\", result)\n",
+        "else:\n",
+        "    print(\"Invalid operator.\")\n",
+        "\n",
+        "if operator in (\"+\", \"-\", \"*\"):\n",
+        "    print(\"Result:\", result)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "GNzep6Vhrq6s",
+        "outputId": "658cade8-e2dc-455e-9fa3-4f895daf6c77"
+      },
+      "execution_count": 1,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter first number: 10\n",
+            "Enter operator (+, -, *, /): +\n",
+            "Enter second number: 20\n",
+            "Result: 30.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "Step 3 — Task 3: Student marks"
+      ],
+      "metadata": {
+        "id": "o8KhynEVrs9c"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Student Marks and Grading System\n",
+        "\n",
+        "marks = []\n",
+        "\n",
+        "for i in range(1, 6):\n",
+        "    mark = float(input(f\"Enter marks for subject {i}: \"))\n",
+        "    marks.append(mark)\n",
+        "\n",
+        "total = sum(marks)\n",
+        "percentage = total / 5\n",
+        "\n",
+        "if percentage >= 90:\n",
+        "    grade = \"A\"\n",
+        "elif percentage >= 80:\n",
+        "    grade = \"B\"\n",
+        "elif percentage >= 70:\n",
+        "    grade = \"C\"\n",
+        "elif percentage >= 60:\n",
+        "    grade = \"D\"\n",
+        "else:\n",
+        "    grade = \"Fail\"\n",
+        "\n",
+        "print(\"\\n----- Student Result -----\")\n",
+        "print(\"Total Marks:\", total, \"/ 500\")\n",
+        "print(\"Percentage:\", percentage, \"%\")\n",
+        "print(\"Grade:\", grade)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "bkkyvErbrtND",
+        "outputId": "30b1382a-3c0e-43fe-fa1a-9bfef7f91baf"
+      },
+      "execution_count": 2,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter marks for subject 1: 50\n",
+            "Enter marks for subject 2: 78\n",
+            "Enter marks for subject 3: 95\n",
+            "Enter marks for subject 4: 96\n",
+            "Enter marks for subject 5: 99\n",
+            "\n",
+            "----- Student Result -----\n",
+            "Total Marks: 418.0 / 500\n",
+            "Percentage: 83.6 %\n",
+            "Grade: B\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
